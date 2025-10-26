@@ -14,14 +14,17 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "apollo-server": "^3.13.0",
+    "@apollo/server": "^5.0.0",
     "dotenv": "^17.2.3",
     "graphql": "^16.11.0",
+    "graphql-tag": "^2.12.6",
+    "lodash.merge": "^4.6.2",
     "mongodb": "^6.20.0",
     "uuid": "^13.0.0",
     "zod": "^4.1.12"
   },
   "devDependencies": {
+    "@types/lodash.merge": "^4.6.9",
     "@types/node": "^24.9.1",
     "nodemon": "^3.1.10",
     "ts-node": "^10.9.2",
